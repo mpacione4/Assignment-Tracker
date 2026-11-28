@@ -1,0 +1,33 @@
+# Student Assignment Tracker
+
+## Description
+
+...
+
+## Features
+
+- ...
+- ...
+- ...
+
+## Technologies Used
+
+...
+
+## How to Run
+
+1. ...
+2. ...
+3. ...
+
+## Screenshots
+
+Add screenshots here
+
+## What I Learned
+
+...
+
+## Future Improvements
+
+...
