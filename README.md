@@ -41,7 +41,7 @@ Add screenshots, diagrams, or demo videos here.
 3. Compile the program: g++ -std=c++17 *.cpp -o AssignmentTracker
 4. Run the program: ./AssignmentTracker
 
-#How to Use
+# How to Use
 1. Run the program as instructed above
 2. Follow the menu prompt displayed in the terminal
 3. Choose one of the seven options:
