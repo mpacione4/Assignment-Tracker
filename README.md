@@ -45,14 +45,14 @@ Add screenshots, diagrams, or demo videos here.
 1. Run the program as instructed above
 2. Follow the menu prompt displayed in the terminal
 3. Choose one of the seven options:
-  - Add an assignment by entering its name, course, and due date.
-  - View all assignments currently stored in the tracker.
-  - Remove an assignment by entering its name.
-  - Mark an assignment as complete by entering its name.
-  - Search for assignments by course.
-  - Sort assignments by due date.
-  - Exit the program.
-4. Continue selecting options to manage assignments until you choose to exit.
+  - Add an assignment by entering its name, course, and due date
+  - View all assignments currently stored in the tracker
+  - Remove an assignment by entering its name
+  - Mark an assignment as complete by entering its name
+  - Search for assignments by course
+  - Sort assignments by due date
+  - Exit the program
+4. Continue selecting options to manage assignments until you choose to exit
 
 ## Outcome
 The finished program allows users to add, view, remove, search, and sort assignments. Users can also mark assignments as complete and keep track of due dates. Overall, the project allows students to organize their schoolwork in one place.
