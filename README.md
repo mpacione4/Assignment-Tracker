@@ -41,6 +41,10 @@ This screenshot shows the program running in the terminal. The user can add, rem
 ### Project Demo
 
 
+https://github.com/user-attachments/assets/e4d4110b-c1fc-4e0f-ad5d-d22b3c4d4cbc
+
+
+
 ## Installation and Usage
 1. Clone the repository: git clone https://github.com/mpacione4/Assignment-Tracker.git
 2. Navigate to the project directory: cd Assignment-Tracker
