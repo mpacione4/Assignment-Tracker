@@ -41,7 +41,7 @@ This screenshot shows the program running in the terminal. The user can add, rem
 ### Project Demo
 
 
-https://github.com/user-attachments/assets/e4d4110b-c1fc-4e0f-ad5d-d22b3c4d4cbc
+https://github.com/user-attachments/assets/932753ea-4a2a-4ca8-be0d-e10ba05b86a5
 
 
 
