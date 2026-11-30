@@ -30,10 +30,16 @@ The general process works as follows:
 - When prompted, the tracker can display the assignments it's storing
 
 ## Process Visuals and Demos
-Add screenshots, diagrams, or demo videos here.
-//Screenshots of code with explanations and comments
-//Screenshot of final output
-//Demo video
+### Assignment Operations
+![Assignment Tracker Output](assignmentTrackerCode.png)
+The Tracker class manages the assignments stored in the program. It uses a vector of Assignment objects to store multiple assignments and provides functions to add, remove, search for, sort, and update them.
+
+### Program Output
+![Assignment Tracker Output](assignmentTrackerOutput.png)
+This screenshot shows the program running in the terminal. The user can add, remove, display, mark completed, and organize their assignments.
+
+### Project Demo
+
 
 ## Installation and Usage
 1. Clone the repository: git clone https://github.com/mpacione4/Assignment-Tracker.git
